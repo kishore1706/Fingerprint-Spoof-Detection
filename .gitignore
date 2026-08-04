@@ -7,10 +7,6 @@ __pycache__/
 venv/
 .env
 
-# Model weights
-models/*.pth
-models/*.pt
-
 # Output files
 outputs/
 
