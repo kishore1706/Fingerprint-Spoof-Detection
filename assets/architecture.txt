@@ -1,0 +1,26 @@
+                 Fingerprint Image
+                          │
+                          
+              Image Preprocessing
+        Resize - Normalize - Tensor
+                          │
+                          
+           MobileNetV3-Small Backbone(Transfer Learning)
+                          │
+                          
+                Feature Extraction
+                          │
+                          
+              Fully Connected Layer
+                          │
+                          
+                  Softmax Binary Classifier
+                  ┌───────────────┐
+                  │               │
+                                 
+               LIVE            SPOOF
+
+                        │
+                        
+        Evaluation Metrics & Visualization
+     Accuracy • APCER • BPCER • EER • ROC
